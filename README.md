@@ -3,6 +3,8 @@
 > **Voice-first vernacular citizen scheme navigator for Uttar Pradesh**
 > Built for **Hack Uttar Pradesh 2026** — Arena 01: *AI for Bharat & Vernacular Tech* (Riwa Creatives)
 
+[![CI & Deploy (GitHub Pages)](https://github.com/yashuraghuvanshi4-pixel/sarkari-saathi/actions/workflows/ci-pages.yml/badge.svg)](https://github.com/yashuraghuvanshi4-pixel/sarkari-saathi/actions/workflows/ci-pages.yml)
+
 **बोलिये, योजना मिलेगी** — हिन्दी, अवधी, भोजपुरी, उर्दू या हिंग्लिश में बोलें और जानें कि आपके लिए कौन-कौन सी सरकारी योजनाएँ मिल सकती हैं, क्यों मिलती हैं, कौन-कौन से दस्तावेज़ चाहिए और आवेदन कैसे करना है।
 
 ---

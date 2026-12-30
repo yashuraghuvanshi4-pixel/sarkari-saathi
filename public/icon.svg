@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sarkari Saathi">
+  <rect width="128" height="128" rx="28" fill="#1f3557"/>
+  <path d="M64 22 L100 38 V64 C100 86 84 101 64 108 C44 101 28 86 28 64 V38 Z" fill="#f2a43b" opacity="0.16" stroke="#f2a43b" stroke-width="4"/>
+  <path d="M45 55 Q64 39 83 55" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="45" cy="68" r="7" fill="#f2a43b"/>
+  <circle cx="83" cy="68" r="7" fill="#f2a43b"/>
+  <path d="M46 85 Q64 97 82 85" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+</svg>

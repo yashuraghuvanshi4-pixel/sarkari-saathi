@@ -40,7 +40,7 @@ jobs:
       - name: Verify build output
         run: |
           test -s docs/index.html
-          test -s docs/.nojekyll
+          test -f docs/.nojekyll
           test -n "$(ls docs/assets/*.js)"
           echo "Build verified: docs/index.html + assets present"
 
